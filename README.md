@@ -1,11 +1,11 @@
-# Yespiz
+# Gym4Me
 
 Run `npm install` and `npm run dev` from the repository root to start both Next.js apps.
 
 | Workspace | Local URL |
 | --- | --- |
-| application | [localhost:7031](http://localhost:7031) |
-| admin | [localhost:7032](http://localhost:7032) |
+| application | [localhost:7041](http://localhost:7041) |
+| admin | [localhost:4072](http://localhost:4072) |
 
 Use `npm run dev -w application` or `npm run dev -w admin` to start one app. Run `npm run build`, `npm run lint`, and `npm run check-types` from the root to check the workspace.
 

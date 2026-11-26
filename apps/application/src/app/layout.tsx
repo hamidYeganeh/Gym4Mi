@@ -5,7 +5,7 @@ import "./globals.css";
 
 export async function generateMetadata() {
   const t = await getTranslations("Application.home");
-  return {title: `Yespiz · ${t("title")}`};
+  return {title: `Gym4Me · ${t("title")}`};
 }
 
 export default async function RootLayout({children}: LayoutProps<"/">) {

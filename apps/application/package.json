@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 7031",
+    "dev": "next dev -p 7041",
     "build": "next build",
-    "start": "next start -p 7031",
+    "start": "next start -p 7041",
     "lint": "eslint",
     "check-types": "next typegen && tsc --noEmit"
   },

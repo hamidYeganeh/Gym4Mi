@@ -1,5 +1,5 @@
 {
-  "name": "yespiz",
+  "name": "gym4me",
   "private": true,
   "scripts": {
     "build": "turbo run build",

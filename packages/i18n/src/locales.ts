@@ -1,5 +1,5 @@
 export const defaultLocale = "en";
-export const localeCookie = "yespiz-locale";
+export const localeCookie = "gym4me-locale";
 export const locales = ["en", "nl-AT"] as const;
 export type Locale = (typeof locales)[number];
 
